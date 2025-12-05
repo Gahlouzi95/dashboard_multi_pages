@@ -1,0 +1,98 @@
+[theme]
+# Thème Émeraude Premium avec sophistication maximale
+base = "dark"
+
+# Couleurs principales - Palette Émeraude
+primaryColor = "#00D9A3"
+backgroundColor = "#0F2E1B"
+secondaryBackgroundColor = "#1A4D35"
+textColor = "#E8F5F1"
+
+# Couleurs pour les codes et liens
+codeTextColor = "#26F0CE"
+codeBackgroundColor = "#0F2E1B"
+linkColor = "#00D9A3"
+linkUnderline = true
+
+# Couleurs des bordes et dataframes
+borderColor = "#00A876"
+dataframeBorderColor = "#00D9A3"
+dataframeHeaderBackgroundColor = "#00A876"
+
+# Rayons des bordures (arrondi) - Premium
+baseRadius = "1rem"
+buttonRadius = "0.7rem"
+
+# Affichage des bordures des widgets
+showWidgetBorder = false
+
+# Palette de couleurs pour les graphiques et badges - Émeraude
+redColor = "#FF6B6B"
+redBackgroundColor = "#3D0A1A"
+redTextColor = "#FF9999"
+
+orangeColor = "#FFA94D"
+orangeBackgroundColor = "#3D1F10"
+orangeTextColor = "#FFD4A3"
+
+yellowColor = "#FFE66D"
+yellowBackgroundColor = "#3D3410"
+yellowTextColor = "#FFF5B3"
+
+greenColor = "#00D9A3"
+greenBackgroundColor = "#0A3D2D"
+greenTextColor = "#4DFFCC"
+
+blueColor = "#26F0CE"
+blueBackgroundColor = "#0A2D3D"
+blueTextColor = "#99F5E8"
+
+violetColor = "#9D4EDD"
+violetBackgroundColor = "#3D1A5F"
+violetTextColor = "#D9A3FF"
+
+grayColor = "#7B8BA8"
+grayBackgroundColor = "#1A4D35"
+grayTextColor = "#A9B5C7"
+
+# Couleurs de graphiques en séquence - Dégradé Émeraude
+chartSequentialColors = ["#00D9A3", "#00A876", "#008860", "#00664D", "#004D35"]
+
+# Couleurs catégoriques pour les graphiques Plotly - Palette Émeraude enrichie
+chartCategoricalColors = [
+    "#00D9A3",
+    "#00A876",
+    "#26F0CE",
+    "#008860",
+    "#00664D",
+    "#004D35",
+    "#FFA94D",
+    "#FFE66D",
+    "#9D4EDD",
+    "#FF6B6B"
+]
+
+[theme.sidebar]
+# Configuration spécifique de la sidebar - Émeraude
+primaryColor = "#00A876"
+backgroundColor = "#050F0A"
+secondaryBackgroundColor = "#0F2E1B"
+textColor = "#E8F5F1"
+borderColor = "#00D9A3"
+dataframeHeaderBackgroundColor = "#00A876"
+baseRadius = "1rem"
+showWidgetBorder = false
+
+[client]
+# Options de client Streamlit
+showErrorDetails = true
+showWarningOnDirectExecution = true
+
+[logger]
+# Configuration du logger
+level = "info"
+
+[ui]
+# Options d'interface utilisateur
+hideTopBar = false
+hideSidebarNav = false
